@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مسابقة الجوائز المالية الكبرى</title>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;700;800&display=swap" rel="stylesheet">
+    
+    <style>
+        /* الإعدادات الأساسية */
+        :root {
+            --gold: #e5b353;
+            --gold-glow: rgba(229, 179, 83, 0.3);
+            --dark-bg: #0a0a0a;
+            --card-bg: #1c1c1c;
+            --text-light: #f5f5f5;
+            --text-gray: #888;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: var(--dark-bg);
+            color: var(--text-light);
+            font-family: 'Tajawal', sans-serif;
+            text-align: center;
+        }
+
+        /* القسم العلوي (الرئيسي) */
+        .hero {
+            padding: 60px 20px 40px;
+            background: radial-gradient(circle at top, #2a2210 0%, var(--dark-bg) 70%);
+        }
+
+        .hero h1 {
+            color: var(--gold);
+            font-size: 2.2rem;
+            font-weight: 800;
+            margin-bottom: 10px;
+            text-shadow: 0 0 15px var(--gold-glow);
+        }
+
+        .hero p {
+            font-size: 1.1rem;
+            margin-bottom: 30px;
+            color: #ccc;
+        }
+
+        .cta-button {
+            background-color: var(--gold);
+            color: #000;
+            font-family: 'Tajawal', sans-serif;
+            font-size: 1rem;
+            font-weight: 700;
+            padding: 15px 30px;
+            border: none;
+            border-radius: 30px;
+            cursor: pointer;
+            box-shadow: 0 4px 15px var(--gold-glow);
+            transition: all 0.3s ease;
+            width: 90%;
+            max-width: 400px;
+            text-decoration: none;
+            display: inline-block;
+            box-sizing: border-box;
+        }
+
+        .cta-button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(229, 179, 83, 0.5);
+            background-color: #f0c265;
+        }
+
+        /* قسم الجوائز */
+        .prizes {
+            padding: 40px 20px;
+        }
+
+        .prizes-title {
+            color: var(--gold);
+            font-size: 1.5rem;
+            margin-bottom: 30px;
+            font-weight: 700;
+        }
+
+        .cards-container {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 20px;
+        }
+
+        .prize-card {
+            background-color: var(--card-bg);
+            border-radius: 15px;
+            padding: 25px 20px;
+            width: 90%;
+            max-width: 400px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
+            border: 1px solid #2a2a2a;
+        }
+
+        /* تمييز كارت المركز الأول */
+        .prize-card.first {
+            border: 1px solid var(--gold);
+            box-shadow: 0 0 20px var(--gold-glow);
+            background: linear-gradient(180deg, #1c1c1c 0%, #17140b 100%);
+        }
+
+        .prize-card.first .rank {
+            color: var(--gold);
+        }
+
+        .medal-icon {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+
+        .rank {
+            font-size: 1rem;
+            color: #bbb;
+            margin-bottom: 5px;
+        }
+
+        .amount {
+            font-size: 1.5rem;
+            font-weight: 800;
+            margin: 0;
+            letter-spacing: 1px;
+        }
+
+        /* التذييل (الفوتر) */
+        footer {
+            padding: 30px 20px;
+            color: var(--text-gray);
+            font-size: 0.8rem;
+            border-top: 1px solid #1a1a1a;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <header class="hero">
+        <h1>🏆 مسابقة الجوائز المالية الكبرى</h1>
+        <p>شارك الآن واربح جوائز نقدية تصل إلى 50,000 دولار!</p>
+        <a href="Https://aff.mmbbd.shop/?utm_medium=1bcc668f9880a298da567d261d7430d609a53b12&utm_campaign=Elxo" class="cta-button">اضغط هنا لتسجيل رقم هاتفك لدخول السحب</a>
+    </header>
+
+    <section class="prizes">
+        <div class="prizes-title">الجوائز</div>
+        
+        <div class="cards-container">
+            <div class="prize-card first">
+                <div class="medal-icon">🥇</div>
+                <div class="rank">المركز الأول</div>
+                <div class="amount">50,000 دولار أمريكي</div>
+            </div>
+
+            <div class="prize-card">
+                <div class="medal-icon">🥈</div>
+                <div class="rank">المركز الثاني</div>
+                <div class="amount">25,000 دولار أمريكي</div>
+            </div>
+
+            <div class="prize-card">
+                <div class="medal-icon">🥉</div>
+                <div class="rank">المركز الثالث</div>
+                <div class="amount">10,000 دولار أمريكي</div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        المسابقة متاحة لجميع المشتركين • الشروط والأحكام تطبق
+    </footer>
+
+</body>
+</html>
